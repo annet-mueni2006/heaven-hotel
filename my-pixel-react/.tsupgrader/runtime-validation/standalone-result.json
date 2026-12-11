@@ -1,0 +1,291 @@
+{
+  "planHash": "ae1e3d518c8d95576215eddbc66fae50e8d0d973771d94b86f8731777821c9b3",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-11T07:38:21.0823685Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "frontend-lint",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E heaven-hotel@0.0.0 lint\r\n\u003E oxlint\r\n\r\n",
+        "durationMs": 7902
+      },
+      {
+        "name": "frontend-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E heaven-hotel@0.0.0 build\r\n\u003E vite build\r\n\r\n\u001B[36mvite v8.3.8 \u001B[32mbuilding client environment for production...\u001B[36m\u001B[39m\r\ntransforming...\r\n\u2713 37 modules transformed.\r\nrendering chunks...\r\ncomputing gzip size...\r\ndist/index.html                            1.06 kB \u2502 gzip:  0.52 kB\r\ndist/assets/index-CQYV1tiE.css            44.42 kB \u2502 gzip:  9.39 kB\r\ndist/assets/Auth-CjQYBUTl.js               2.95 kB \u2502 gzip:  1.24 kB\r\ndist/assets/Home-_DNZ9yjf.js               3.11 kB \u2502 gzip:  1.01 kB\r\ndist/assets/Menu-Dau7W_6p.js               3.17 kB \u2502 gzip:  1.32 kB\r\ndist/assets/PasswordReset-DpJcd_Kt.js      3.33 kB \u2502 gzip:  1.14 kB\r\ndist/assets/Cart-h6KsRl-0.js               4.67 kB \u2502 gzip:  1.73 kB\r\ndist/assets/RestaurantPages-B0GjiZMD.js   38.35 kB \u2502 gzip:  9.12 kB\r\ndist/assets/index-tIIN1KCo.js            281.01 kB \u2502 gzip: 89.04 kB\r\n\r\n\u001B[32m\u2713 built in 2.67s\u001B[39m\r\n",
+        "durationMs": 6610
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "Found 16 test(s).\r\nUsing existing test database for alias \u0027default\u0027...\r\n\r\nSystem check identified no issues (0 silenced).\r\n................\r\n----------------------------------------------------------------------\r\nRan 16 tests in 75.483s\r\n\r\nOK\r\nPreserving test database for alias \u0027default\u0027...\r\n\r\n",
+        "durationMs": 84815,
+        "testResults": {
+          "testFramework": "unknown",
+          "runnerDetectedFrom": "none",
+          "testsTotal": 0,
+          "testsPassed": 0,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": true
+        }
+      },
+      {
+        "name": "postgres-connects",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "20 objects imported automatically (use -v 2 for details).\r\n\r\n",
+        "durationMs": 3963
+      },
+      {
+        "name": "available-menu-data",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "20 objects imported automatically (use -v 2 for details).\r\n\r\n",
+        "durationMs": 2257
+      },
+      {
+        "name": "frontend-home-200",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!doctype html\u003E\n\u003Chtml lang=\u0022en\u0022\u003E\n  \u003Chead\u003E\n    \u003Cscript type=\u0022module\u0022\u003Eimport { injectIntoGlobalHook } from \u0022/@react-refresh\u0022;\ninjectIntoGlobalHook(window);\nwindow.$RefreshReg$ = () =\u003E {};\nwindow.$RefreshSig$ = () =\u003E (type) =\u003E type;\u003C/script\u003E\n\n    \u003Cscript type=\u0022module\u0022 src=\u0022/@vite/client\u0022\u003E\u003C/script\u003E\n\n    \u003Cmeta charset=\u0022UTF-8\u0022 /\u003E\n    \u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1.0\u0022 /\u003E\n    \u003Cmeta name=\u0022theme-color\u0022 content=\u0022#214e3d\u0022 /\u003E\n    \u003Cmeta name=\u0022description\u0022 content=\u0022Order something lovely from Heaven Hotel. Browse the menu, order to your table, and follow your meal.\u0022 /\u003E\n    \u003Clink rel=\u0022icon\u0022 type=\u0022image/svg\u002Bxml\u0022 href=\u0022/favicon.svg\u0022 /\u003E\n    \u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.googleapis.com\u0022 /\u003E\n    \u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.gstatic.com\u0022 crossorigin /\u003E\n    \u003Clink rel=\u0022stylesheet\u0022 href=\u0022https://fonts.googleapis.com/css2?family=DM\u002BSans:wght@400;500;600;700\u0026family=Playfair\u002BDisplay:wght@500;600;700\u0026display=swap\u0022 /\u003E\n    \u003Clink rel=\u0022preconnect\u0022 href=\u0022https://images.unsplash.com\u0022 crossorigin /\u003E\n    \u003Ctitle\u003EHeaven Hotel - Good food, beautiful moments\u003C/title\u003E\n  \u003C/head\u003E\n  \u003Cbody\u003E\n    \u003Cdiv id=\u0022root\u0022\u003E\u003C/div\u003E\n    \u003Cscript type=\u0022module\u0022 src=\u0022/src/main.jsx\u0022\u003E\u003C/script\u003E\n  \u003C/body\u003E\n\u003C/html\u003E\n\n--- server output ---\nnpm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E heaven-hotel@0.0.0 dev\r\n\u003E vite --host 127.0.0.1 --port 5174 --strictPort\r\n\r\n\r\n  \u001B[32m\u001B[1mVITE\u001B[22m v8.3.8\u001B[39m  \u001B[2mready in \u001B[0m\u001B[1m1064\u001B[22m\u001B[2m\u001B[0m ms\u001B[22m\r\n\r\n  \u001B[32m\u279C\u001B[39m  \u001B[1mLocal\u001B[22m:   \u001B[36mhttp://127.0.0.1:\u001B[1m5174\u001B[22m/\u001B[39m\r\n",
+        "durationMs": 3702
+      },
+      {
+        "name": "django-menu-api-200",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n[{\u0022id\u0022:1,\u0022name\u0022:\u0022Avocado toast\u0022,\u0022category\u0022:\u0022Breakfast\u0022,\u0022price\u0022:\u0022850.00\u0022,\u0022description\u0022:\u0022Sourdough, smashed avocado, feta \u0026 chilli honey.\u0022,\u0022image\u0022:\u0022https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format\u0026fit=crop\u0026w=700\u0026q=80\u0022,\u0022is_available\u0022:true,\u0022created_at\u0022:\u00222026-12-09T06:36:23.134487Z\u0022,\u0022updated_at\u0022:\u00222026-12-09T06:36:23.134545Z\u0022},{\u0022id\u0022:2,\u0022name\u0022:\u0022Berry pancakes\u0022,\u0022category\u0022:\u0022Breakfast\u0022,\u0022price\u0022:\u0022780.00\u0022,\u0022description\u0022:\u0022Fluffy buttermilk stacks with berries \u0026 maple.\u0022,\u0022image\u0022:\u0022https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format\u0026fit=crop\u0026w=700\u0026q=80\u0022,\u0022is_available\u0022:true,\u0022created_at\u0022:\u00222026-12-09T06:36:23.166976Z\u0022,\u0022updated_at\u0022:\u00222026-12-09T06:36:23.167080Z\u0022},{\u0022id\u0022:3,\u0022name\u0022:\u0022Eggs benedict\u0022,\u0022category\u0022:\u0022Breakfast\u0022,\u0022price\u0022:\u0022950.00\u0022,\u0022description\u0022:\u0022Poached eggs, hollandaise \u0026 toasted brioche.\u0022,\u0022image\u0022:\u0022https://images.unsplash.com/photo-1608039829572-78524f79c4c7?auto=format\u0026fit=crop\u0026w=700\u0026q=80\u0022,\u0022is_available\u0022:true,\u0022created_at\u0022:\u00222026-12-09T06:36:23.175991Z\u0022,\u0022updated_at\u0022:\u00222026-12-09T06:36:23.176452Z\u0022},{\u0022id\u0022:8,\u0022name\u0022:\u0022Chocolate fondant\u0022,\u0022category\u0022:\u0022Desserts\u0022,\u0022price\u0022:\u0022650.00\u0022,\u0022description\u0022:\u0022Warm dark chocolate cake with vanilla cream.\u0022,\u0022image\u0022:\u0022https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format\u0026fit=crop\u0026w=700\u0026q=80\u0022,\u0022is_available\u0022:true,\u0022created_at\u0022:\u00222026-12-09T06:36:23.261810Z\u0022,\u0022updated_at\u0022:\u00222026-12-09T06:36:23.261852Z\u0022},{\u0022id\u0022:9,\u0022name\u0022:\u0022Lemon tart\u0022,\u0022category\u0022:\u0022Desserts\u0022,\u0022price\u0022:\u0022550.00\u0022,\u0022description\u0022:\u0022Buttery pastry, bright lemon curd \u0026 cream.\u0022,\u0022image\u0022:\u0022https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format\u0026fit=crop\u0026w=700\u0026q=80\u0022,\u0022is_available\u0022:true,\u0022created_at\u0022:\u00222026-12-09T06:36:23.268788Z\u0022,\u0022updated_at\u0022:\u00222026-12-09T06:36:23.268834Z\u0022},{\u0022id\u0022:11,\u0022name\u0022:\u0022Fresh passion juice\u0022,\u0022category\u0022:\u0022Drinks\u0022,\u0022price\u0022:\u0022350.00\u0022,\u0022description\u0022:\u0022Freshly pressed passion fruit, served chilled.\u0022,\u0022image\u0022:\u0022https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format\u0026fit=crop\u0026w=700\u0026q=80\u0022,\u0022is_available\u0022:true,\u0022created_at\u0022:\u00222026-12-09T06:36:23.302294Z\u0022,\u0022updated_at\u0022:\u00222026-12-09T06:36:23.302328Z\u0022},{\u0022id\u0022:10,\u0022name\u0022:\u0022Vanilla iced latte\u0022,\u0022category\u0022:\u0022Drinks\u0022,\u0022price\u0022:\u0022450.00\u0022,\u0022description\u0022:\u0022Double espresso, milk \u0026 house vanilla.\u0022,\u0022image\u0022:\u0022https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format\u0026fit=crop\u0026w=700\u0026q=80\u0022,\u0022is_available\u0022:true,\u0022created_at\u0022:\u00222026-12-09T06:36:23.297608Z\u0022,\u0022updated_at\u0022:\u00222026-12-09T06:36:23.297663Z\u0022},{\u0022id\u0022:6,\u0022name\u0022:\u0022Garden chicken bowl\u0022,\u0022category\u0022:\u0022Mains\u0022,\u0022price\u0022:\u00221250.00\u0022,\u0022description\u0022:\u0022Grilled chicken, grains, avocado \u0026 tahini.\u0022,\u0022image\u0022:\u0022https://images.unsplash.com/photo-1547592180-85f173990554?auto=format\u0026fit=crop\u0026w=700\u0026q=80\u0022,\u0022is_available\u0022:true,\u0022created_at\u0022:\u00222026-12-09T06:36:23.235222Z\u0022,\u0022updated_at\u0022:\u00222026-12-09T06:36:23.235273Z\u0022},{\u0022id\u0022:4,\u0022name\u0022:\u0022Grilled salmon\u0022,\u0022category\u0022:\u0022Mains\u0022,\u0022price\u0022:\u00221850.00\u0022,\u0022description\u0022:\u0022Herb-crusted salmon, greens \u0026 lemon butter.\u0022,\u0022image\u0022:\u0022https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format\u0026fit=crop\u0026w=700\u0026q=80\u0022,\u0022is_available\u0022:true,\u0022created_at\u0022:\u00222026-12-09T06:36:23.217190Z\u0022,\u0022updated_at\u0022:\u00222026-12-09T06:36:23.217244Z\u0022},{\u0022id\u0022:5,\u0022name\u0022:\u0022House beef burger\u0022,\u0022category\u0022:\u0022Mains\u0022,\u0022price\u0022:\u00221450.00\u0022,\u0022description\u0022:\u0022Angus beef, aged cheddar \u0026 hand-cut fries.\u0022,\u0022image\u0022:\u0022https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format\u0026fit=crop\u0026w=700\u0026q=80\u0022,\u0022is_available\u0022:true,\u0022created_at\u0022:\u00222026-12-09T06:36:23.228347Z\u0022,\u0022updated_at\u0022:\u00222026-12-09T06:36:23.229403Z\u0022},{\u0022id\u0022:7,\u0022name\u0022:\u0022Margherita pizza\u0022,\u0022category\u0022:\u0022Pizza\u0022,\u0022price\u0022:\u00221350.00\u0022,\u0022description\u0022:\u0022San Marzano tomato, fior di latte \u0026 basil.\u0022,\u0022image\u0022:\u0022https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format\u0026fit=crop\u0026w=700\u0026q=80\u0022,\u0022is_available\u0022:true,\u0022created_at\u0022:\u00222026-12-09T06:36:23.249355Z\u0022,\u0022updated_at\u0022:\u00222026-12-09T06:36:23.249403Z\u0022}]\n--- server output ---\nPerforming system checks...\r\n\r\nSystem check identified no issues (0 silenced).\r\nDecember 11, 2026 - 10:38:20\r\nDjango version 6.1.4, using settings \u0027backed.settings\u0027\r\nStarting WSGI development server at http://127.0.0.1:8001/\r\nQuit the server with CTRL-BREAK.\r\n\r\nWARNING: This is a development server. D\n\u2026[truncated]",
+        "durationMs": 4552
+      }
+    ],
+    "executions": [
+      {
+        "source": "frontend-lint",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "cwd": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\my-pixel-react",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.13.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.20.0",
+        "cleanup": {
+          "RootProcessId": 61516,
+          "Completed": true,
+          "ProcessesObserved": 6,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      },
+      {
+        "source": "frontend-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\my-pixel-react",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.13.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.20.0",
+        "cleanup": {
+          "RootProcessId": 57184,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\.venv\\Scripts\\python.exe",
+        "args": [
+          "manage.py",
+          "test",
+          "--keepdb"
+        ],
+        "cwd": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\backed",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": null,
+        "nodeVersion": null,
+        "packageManager": null,
+        "packageManagerExecutable": null,
+        "packageManagerVersion": null,
+        "cleanup": {
+          "RootProcessId": 60920,
+          "Completed": true,
+          "ProcessesObserved": 3,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "postgres-connects",
+        "resolvedExecutable": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\.venv\\Scripts\\python.exe",
+        "args": [
+          "manage.py",
+          "shell",
+          "-c",
+          "from django.db import connection; connection.ensure_connection(); assert connection.vendor == \u0027postgresql\u0027"
+        ],
+        "cwd": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\backed",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": null,
+        "nodeVersion": null,
+        "packageManager": null,
+        "packageManagerExecutable": null,
+        "packageManagerVersion": null,
+        "cleanup": {
+          "RootProcessId": 60656,
+          "Completed": true,
+          "ProcessesObserved": 3,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "available-menu-data",
+        "resolvedExecutable": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\.venv\\Scripts\\python.exe",
+        "args": [
+          "manage.py",
+          "shell",
+          "-c",
+          "from myapp.models import MenuItem; assert MenuItem.objects.filter(is_available=True).exists()"
+        ],
+        "cwd": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\backed",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": null,
+        "nodeVersion": null,
+        "packageManager": null,
+        "packageManagerExecutable": null,
+        "packageManagerVersion": null,
+        "cleanup": {
+          "RootProcessId": 25840,
+          "Completed": true,
+          "ProcessesObserved": 3,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "frontend-home-200",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "5174",
+          "--strictPort"
+        ],
+        "cwd": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\my-pixel-react",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.13.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.20.0",
+        "cleanup": {
+          "RootProcessId": 60948,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      },
+      {
+        "source": "django-menu-api-200",
+        "resolvedExecutable": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\.venv\\Scripts\\python.exe",
+        "args": [
+          "manage.py",
+          "runserver",
+          "127.0.0.1:8001",
+          "--noreload"
+        ],
+        "cwd": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\backed",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": null,
+        "nodeVersion": null,
+        "packageManager": null,
+        "packageManagerExecutable": null,
+        "packageManagerVersion": null,
+        "cleanup": {
+          "RootProcessId": 55076,
+          "Completed": true,
+          "ProcessesObserved": 3,
+          "ProcessesTerminated": 3,
+          "Failure": null
+        }
+      }
+    ]
+  }
+}

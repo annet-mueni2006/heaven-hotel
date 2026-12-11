@@ -1,0 +1,100 @@
+{
+  "generatedAt": "2026-12-11T07:12:31+03:00",
+  "generatedOnPlatform": "win32",
+  "projectType": "webapp",
+  "assertions": [
+    {
+      "name": "frontend-lint",
+      "kind": "process",
+      "command": "npm",
+      "args": ["run", "lint"],
+      "verificationMethod": "exit-code",
+      "expected": "0",
+      "timeoutSeconds": 120
+    },
+    {
+      "name": "frontend-build",
+      "kind": "process",
+      "command": "npm",
+      "args": ["run", "build"],
+      "verificationMethod": "exit-code",
+      "expected": "0",
+      "timeoutSeconds": 180
+    },
+    {
+      "name": "tests-pass",
+      "kind": "process",
+      "command": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\.venv\\Scripts\\python.exe",
+      "args": ["manage.py", "test", "--keepdb"],
+      "cwd": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\backed",
+      "verificationMethod": "test-results",
+      "expected": "0",
+      "timeoutSeconds": 300
+    },
+    {
+      "name": "postgres-connects",
+      "kind": "process",
+      "command": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\.venv\\Scripts\\python.exe",
+      "args": [
+        "manage.py",
+        "shell",
+        "-c",
+        "from django.db import connection; connection.ensure_connection(); assert connection.vendor == 'postgresql'"
+      ],
+      "cwd": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\backed",
+      "verificationMethod": "exit-code",
+      "expected": "0",
+      "timeoutSeconds": 60
+    },
+    {
+      "name": "available-menu-data",
+      "kind": "process",
+      "command": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\.venv\\Scripts\\python.exe",
+      "args": [
+        "manage.py",
+        "shell",
+        "-c",
+        "from myapp.models import MenuItem; assert MenuItem.objects.filter(is_available=True).exists()"
+      ],
+      "cwd": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\backed",
+      "verificationMethod": "exit-code",
+      "expected": "0",
+      "timeoutSeconds": 60
+    },
+    {
+      "name": "frontend-home-200",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": [
+        "run",
+        "dev",
+        "--",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "5174",
+        "--strictPort"
+      ],
+      "url": "http://127.0.0.1:5174/",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 120
+    },
+    {
+      "name": "django-menu-api-200",
+      "kind": "http-probe",
+      "startCommand": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\.venv\\Scripts\\python.exe",
+      "startArgs": [
+        "manage.py",
+        "runserver",
+        "127.0.0.1:8001",
+        "--noreload"
+      ],
+      "cwd": "C:\\Users\\PC\\Desktop\\my-pixel-fronted-react\\backed",
+      "url": "http://127.0.0.1:8001/api/menu/",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 60
+    }
+  ]
+}
